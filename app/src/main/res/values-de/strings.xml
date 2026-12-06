@@ -5,6 +5,14 @@
     <string name="recent_progress">Seite %1$d von %2$d</string>
     <string name="recent_progress_unknown">Seite %1$d</string>
     <string name="remove_from_recent">Aus der Liste entfernen</string>
+    <string name="view_as_grid">Miniaturansichten anzeigen</string>
+    <string name="view_as_list">Als Liste anzeigen</string>
+    <string name="remove_recent_title">Aus der Liste entfernen?</string>
+    <string name="remove_recent_message">„%1$s“ wird aus „Zuletzt geöffnet“ entfernt, aber nicht gelöscht.</string>
+    <string name="remove">Entfernen</string>
+    <string name="clear">Leeren</string>
+    <string name="clear_history_title">Verlauf leeren?</string>
+    <string name="clear_history_message">Alle Dateien werden aus „Zuletzt geöffnet“ entfernt, aber nicht gelöscht.</string>
     <string name="back">Zurück</string>
     <string name="crop_margins">Ränder zuschneiden</string>
     <string name="night_mode">Nachtmodus</string>

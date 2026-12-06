@@ -5,6 +5,14 @@
     <string name="recent_progress">Página %1$d de %2$d</string>
     <string name="recent_progress_unknown">Página %1$d</string>
     <string name="remove_from_recent">Remover da lista</string>
+    <string name="view_as_grid">Ver miniaturas</string>
+    <string name="view_as_list">Ver como lista</string>
+    <string name="remove_recent_title">Remover da lista?</string>
+    <string name="remove_recent_message">“%1$s” será removido dos recentes, mas não será apagado.</string>
+    <string name="remove">Remover</string>
+    <string name="clear">Limpar</string>
+    <string name="clear_history_title">Limpar o histórico?</string>
+    <string name="clear_history_message">Todos os arquivos serão removidos dos recentes, mas não serão apagados.</string>
     <string name="back">Voltar</string>
     <string name="crop_margins">Cortar margens</string>
     <string name="night_mode">Modo noturno</string>

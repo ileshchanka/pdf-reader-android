@@ -139,7 +139,13 @@ private val InvertFilter = ColorFilter.colorMatrix(
 )
 
 @Composable
-fun ReaderScreen(uri: Uri, prefs: Prefs, onClose: () -> Unit, onError: (String) -> Unit) {
+fun ReaderScreen(
+    uri: Uri,
+    prefs: Prefs,
+    thumbnails: Thumbnails,
+    onClose: () -> Unit,
+    onError: (String) -> Unit,
+) {
     val context = LocalContext.current
     var doc by remember(uri) { mutableStateOf<PdfDoc?>(null) }
 
@@ -159,6 +165,11 @@ fun ReaderScreen(uri: Uri, prefs: Prefs, onClose: () -> Unit, onError: (String) 
     DisposableEffect(doc) {
         val opened = doc
         onDispose { opened?.close() }
+    }
+    // Миниатюра для главного экрана: при возврате она уже готова, а изменившийся файл её обновит.
+    LaunchedEffect(doc) {
+        val bitmap = doc?.thumbnail() ?: return@LaunchedEffect
+        thumbnails.put(uri, bitmap)
     }
 
     // Ридер всегда в тёмной гамме — меньше отвлекает от страницы.

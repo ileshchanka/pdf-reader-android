@@ -5,6 +5,14 @@
     <string name="recent_progress">第 %1$d 頁，共 %2$d 頁</string>
     <string name="recent_progress_unknown">第 %1$d 頁</string>
     <string name="remove_from_recent">從清單中移除</string>
+    <string name="view_as_grid">顯示縮圖</string>
+    <string name="view_as_list">以清單顯示</string>
+    <string name="remove_recent_title">從清單中移除？</string>
+    <string name="remove_recent_message">將從最近清單中移除「%1$s」，但不會刪除檔案本身。</string>
+    <string name="remove">移除</string>
+    <string name="clear">清除</string>
+    <string name="clear_history_title">清除記錄？</string>
+    <string name="clear_history_message">將從最近清單中移除所有檔案，但不會刪除檔案本身。</string>
     <string name="back">返回</string>
     <string name="crop_margins">裁剪頁邊</string>
     <string name="night_mode">夜間模式</string>

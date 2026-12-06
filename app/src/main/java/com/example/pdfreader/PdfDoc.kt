@@ -136,6 +136,19 @@ class PdfDoc private constructor(
         }
     }
 
+    /** Миниатюра первой страницы для главного экрана. */
+    suspend fun thumbnail(): Bitmap? = withContext(Dispatchers.IO) {
+        mutex.withLock {
+            if (closed) return@withLock null
+            val page = renderer.openPage(0)
+            try {
+                renderThumbnail(page)
+            } finally {
+                page.close()
+            }
+        }
+    }
+
     /** Общая область обрезки уже посчитана. */
     val cropReady: Boolean get() = docCrop != null
 

@@ -5,6 +5,14 @@
     <string name="recent_progress">Str. %1$d z %2$d</string>
     <string name="recent_progress_unknown">Str. %1$d</string>
     <string name="remove_from_recent">Usuń z listy</string>
+    <string name="view_as_grid">Pokaż miniatury</string>
+    <string name="view_as_list">Pokaż jako listę</string>
+    <string name="remove_recent_title">Usunąć z listy?</string>
+    <string name="remove_recent_message">Plik „%1$s” zniknie z ostatnich, ale nie zostanie usunięty.</string>
+    <string name="remove">Usuń</string>
+    <string name="clear">Wyczyść</string>
+    <string name="clear_history_title">Wyczyścić historię?</string>
+    <string name="clear_history_message">Wszystkie pliki znikną z ostatnich, ale nie zostaną usunięte.</string>
     <string name="back">Wstecz</string>
     <string name="crop_margins">Przytnij marginesy</string>
     <string name="night_mode">Tryb nocny</string>

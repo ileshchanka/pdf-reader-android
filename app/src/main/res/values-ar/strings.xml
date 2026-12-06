@@ -5,6 +5,14 @@
     <string name="recent_progress">الصفحة %1$d من %2$d</string>
     <string name="recent_progress_unknown">الصفحة %1$d</string>
     <string name="remove_from_recent">إزالة من القائمة</string>
+    <string name="view_as_grid">عرض الصور المصغّرة</string>
+    <string name="view_as_list">عرض كقائمة</string>
+    <string name="remove_recent_title">إزالة من القائمة؟</string>
+    <string name="remove_recent_message">ستتم إزالة «%1$s» من الملفات الأخيرة، لكن لن يتم حذفه.</string>
+    <string name="remove">إزالة</string>
+    <string name="clear">مسح</string>
+    <string name="clear_history_title">مسح السجل؟</string>
+    <string name="clear_history_message">ستتم إزالة جميع الملفات من الملفات الأخيرة، لكن لن يتم حذفها.</string>
     <string name="back">رجوع</string>
     <string name="crop_margins">قص الهوامش</string>
     <string name="night_mode">الوضع الليلي</string>

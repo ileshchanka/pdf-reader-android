@@ -5,6 +5,14 @@
     <string name="recent_progress">पेज %1$d / %2$d</string>
     <string name="recent_progress_unknown">पेज %1$d</string>
     <string name="remove_from_recent">सूची से हटाएं</string>
+    <string name="view_as_grid">थंबनेल दिखाएँ</string>
+    <string name="view_as_list">सूची के रूप में दिखाएँ</string>
+    <string name="remove_recent_title">सूची से हटाएं?</string>
+    <string name="remove_recent_message">“%1$s” हाल की फ़ाइलों से हटा दी जाएगी, लेकिन डिलीट नहीं होगी।</string>
+    <string name="remove">हटाएं</string>
+    <string name="clear">साफ़ करें</string>
+    <string name="clear_history_title">इतिहास साफ़ करें?</string>
+    <string name="clear_history_message">सभी फ़ाइलें हाल की फ़ाइलों से हटा दी जाएंगी, लेकिन डिलीट नहीं होंगी।</string>
     <string name="back">वापस</string>
     <string name="crop_margins">हाशिये काटें</string>
     <string name="night_mode">नाइट मोड</string>

@@ -8,7 +8,7 @@ import org.json.JSONObject
 
 data class RecentFile(val uri: Uri, val name: String, val pageCount: Int)
 
-/** Простое хранилище настроек: недавние файлы, страница для каждого файла, ночной режим. */
+/** Простое хранилище настроек: недавние файлы, страница для каждого файла, ночной режим, вид главного экрана. */
 class Prefs(context: Context) {
     private val sp = context.getSharedPreferences("reader", Context.MODE_PRIVATE)
 
@@ -42,6 +42,12 @@ class Prefs(context: Context) {
         sp.edit { remove(pageKey(uri)); remove(cropKey(uri)) }
     }
 
+    /** Очищает историю: список недавних вместе с сохранёнными страницами и обрезкой. */
+    fun clearRecent() = sp.edit {
+        remove(KEY_RECENT)
+        sp.all.keys.filter { it.startsWith("page:") || it.startsWith("crop:") }.forEach { remove(it) }
+    }
+
     /** Обрезка полей включается отдельно для каждого файла. */
     fun crop(uri: Uri): Boolean = sp.getBoolean(cropKey(uri), false)
 
@@ -50,6 +56,11 @@ class Prefs(context: Context) {
     var nightMode: Boolean
         get() = sp.getBoolean("night_mode", false)
         set(value) = sp.edit { putBoolean("night_mode", value) }
+
+    /** Недавние файлы на главном экране показываются сеткой миниатюр, а не списком. */
+    var recentGrid: Boolean
+        get() = sp.getBoolean("recent_grid", false)
+        set(value) = sp.edit { putBoolean("recent_grid", value) }
 
     private fun saveRecent(list: List<RecentFile>) {
         val array = JSONArray()
